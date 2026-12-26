@@ -1,1 +1,12 @@
-.tlpp
+# ADVPL / TOTVS
+*.obj
+*.err
+*.log
+*.rpo
+
+# Arquivos gerados pelo VS Code / ADVPL
+.vscode/.advpl/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
