@@ -9,7 +9,7 @@ Exemplo de ProtheusDOC
 @example
 zLogi03()
 @see https://tdn.totvs.com/display/public/PROTHEUS/ProtheusDOC
-/*/
+*/
 User Function zLogi03()
 
 Return 
